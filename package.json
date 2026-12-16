@@ -53,7 +53,7 @@
     "markdownlint": ">=0.25.0"
   },
   "devDependencies": {
-    "@sebastienrousseau/config-kit": "^0.0.10",
+    "@sebastienrousseau/config-kit": "^0.0.12",
     "markdownlint": "^0.42.0"
   },
   "engines": {
